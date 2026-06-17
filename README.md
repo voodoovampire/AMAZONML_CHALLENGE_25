@@ -14,6 +14,7 @@ This repository contains our team's machine learning solution for the Amazon ML 
 
 ## 📁 Project Structure
 ```text
+
 AMAZONML_CHALLENGE_25/
 ├── NOTEBOOKS/
 │   ├── python_code.ipynb
