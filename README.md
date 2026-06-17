@@ -13,21 +13,19 @@ This repository contains our team's machine learning solution for the Amazon ML 
 - **Sajan Raveendran** - Data Analysis & Validation Strategy
 
 ## 📁 Project Structure
+```text
 AMAZONML_CHALLENGE_25/
-│
-├── 📊 NOTEBOOKS/
-│   ├── python_code.ipynb          # MAIN ML SOLUTION
-│   ├── predicted_prices.csv       # FINAL PREDICTIONS  
-│   └── predicted_prices_with_range.csv  # ENHANCED RESULTS
-│
-├── 📁 DATASET/                    # COMPETITION DATA
-│   ├── train.csv                  # TRAINING DATA
-│   └── test.csv                   # TEST DATA
-│
-├── 🔧 SRC/                        # SOURCE CODE
+├── NOTEBOOKS/
+│   ├── python_code.ipynb
+│   ├── predicted_prices.csv
+│   └── predicted_prices_with_range.csv
+├── DATASET/
+│   ├── train.csv
+│   └── test.csv
+├── SRC/
 │   └── (utility scripts)
-│
-└── README.md                      # PROJECT INFO
+└── README.md
+```
 
 ## 🚀 Key Features
 - **Advanced Feature Engineering**: Comprehensive data preprocessing pipeline
